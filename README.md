@@ -1,6 +1,18 @@
-# Merhaba, ben Berkay 👋
+# Berkay Çobanoğlu
 
-🎓 Elektrik-Elektronik Mühendisliği öğrencisiyim (3. sınıf)
-🔧 Gömülü sistemler ve elektronik tasarıma ilgi duyuyorum
-🌱 Şu an öğreniyorum: ESP32, devre tasarımı
-📫 İletişim: [berkaycobanoglu5901@gmail.com]
+**Elektrik-Elektronik Mühendisliği Öğrencisi**  
+Bursa Uludağ Üniversitesi
+
+Mühendislik eğitimimin yanı sıra teknik bilgi ve uygulama becerilerimi geliştirmeye yönelik projeler üzerinde çalışıyorum.
+
+### İlgi Alanlarım
+
+- Gömülü sistemler
+- Mikrodenetleyici programlama
+- Analog ve dijital elektronik
+- Elektronik devre tasarımı
+- Haberleşme protokolleri
+
+### Çalıştığım Teknolojiler
+
+`STM32` · `ESP32` · `Arduino`
